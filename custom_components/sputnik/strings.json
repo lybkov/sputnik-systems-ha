@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sputnik",
+        "description": "Enter the phone number used in the Nash dom app.",
+        "data": {
+          "phone": "Phone number"
+        }
+      },
+      "confirm": {
+        "title": "Confirm authorization",
+        "description": "Enter the SMS code sent to {phone}.",
+        "data": {
+          "auth_code": "SMS code",
+          "resend_code": "Resend SMS code"
+        }
+      },
+      "devices": {
+        "title": "Configure Sputnik",
+        "description": "Select doors and cameras to add to Home Assistant.",
+        "data": {
+          "selected_doors": "Doors",
+          "selected_cameras": "Cameras"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Sputnik",
+        "description": "Your session for {phone} has expired. Submit to request a new SMS code.",
+        "data": {}
+      },
+      "reauth_code": {
+        "title": "Confirm authorization",
+        "description": "Enter the SMS code sent to {phone}.",
+        "data": {
+          "auth_code": "SMS code",
+          "resend_code": "Resend SMS code"
+        }
+      }
+    },
+    "error": {
+      "invalid_phone": "Enter a valid Russian phone number (+7, 7, or 8).",
+      "invalid_code": "Enter the SMS confirmation code.",
+      "invalid_auth": "Invalid or expired SMS code.",
+      "cannot_connect": "Cannot connect to Sputnik API.",
+      "rate_limited": "Too many SMS requests. Wait and try again.",
+      "unknown": "Unexpected error."
+    },
+    "abort": {
+      "already_configured": "This phone number is already configured.",
+      "reauth_successful": "Re-authentication succeeded."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Sputnik",
+        "description": "Select doors and cameras to expose in Home Assistant.",
+        "data": {
+          "selected_doors": "Doors",
+          "selected_cameras": "Cameras"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Session expired. Re-authentication required.",
+      "cannot_connect": "Cannot connect to Sputnik API.",
+      "unknown": "Unexpected error."
+    }
+  }
+}

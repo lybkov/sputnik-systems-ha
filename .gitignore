@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.log
+*.har
+*.pcap
+*.pcapng
+.sputnik_session.json
+session.json
+.DS_Store
+M1/
+M2/
+M2.1/
+M2.2/

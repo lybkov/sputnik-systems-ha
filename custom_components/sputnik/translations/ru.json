@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sputnik",
+        "description": "Введите номер телефона, используемый в приложении «Наш дом».",
+        "data": {
+          "phone": "Номер телефона"
+        }
+      },
+      "confirm": {
+        "title": "Подтверждение авторизации",
+        "description": "Введите код, полученный в SMS на номер {phone}.",
+        "data": {
+          "auth_code": "Код подтверждения",
+          "resend_code": "Отправить код повторно"
+        }
+      },
+      "devices": {
+        "title": "Настройка Sputnik",
+        "description": "Выберите двери и камеры для добавления в Home Assistant.",
+        "data": {
+          "selected_doors": "Двери",
+          "selected_cameras": "Камеры"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Повторная авторизация Sputnik",
+        "description": "Сессия для {phone} истекла. Нажмите «Отправить», чтобы запросить новый SMS-код.",
+        "data": {}
+      },
+      "reauth_code": {
+        "title": "Подтверждение авторизации",
+        "description": "Введите код, полученный в SMS на номер {phone}.",
+        "data": {
+          "auth_code": "Код подтверждения",
+          "resend_code": "Отправить код повторно"
+        }
+      }
+    },
+    "error": {
+      "invalid_phone": "Введите корректный номер телефона (+7, 7 или 8).",
+      "invalid_code": "Введите код подтверждения из SMS.",
+      "invalid_auth": "Неправильный или просроченный SMS-код.",
+      "cannot_connect": "Не удалось подключиться к API Sputnik.",
+      "rate_limited": "Слишком много запросов SMS. Подождите и повторите попытку.",
+      "unknown": "Неожиданная ошибка."
+    },
+    "abort": {
+      "already_configured": "Этот номер телефона уже настроен.",
+      "reauth_successful": "Повторная авторизация выполнена."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Настройка Sputnik",
+        "description": "Выберите двери и камеры для отображения в Home Assistant.",
+        "data": {
+          "selected_doors": "Двери",
+          "selected_cameras": "Камеры"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Сессия истекла. Требуется повторная авторизация.",
+      "cannot_connect": "Не удалось подключиться к API Sputnik.",
+      "unknown": "Неожиданная ошибка."
+    }
+  }
+}
